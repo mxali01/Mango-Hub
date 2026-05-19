@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background:linear-gradient(to bottom,#ffb300,#ffc107);
+            min-height:100vh;
+        }
+
+        nav{
+            background:black;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav h1{
+            color:#ffb300;
+            font-size:45px;
+            font-family:'Lobster', cursive;
+        }
+
+        .title{
+            text-align:center;
+            color:white;
+            font-size:70px;
+            margin-top:40px;
+            font-family:'Lobster', cursive;
+        }
+
+        .products{
+            width:90%;
+            margin:auto;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            margin-top:50px;
+            flex-wrap:wrap;
+            padding-bottom:50px;
+        }
+
+        .card{
+            background:white;
+            width:300px;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 5px 20px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            text-align:center;
+            margin-top:15px;
+            font-size:28px;
+        }
+
+        .card p{
+            text-align:center;
+            font-size:22px;
+            margin:15px 0;
+            color:#ff9800;
+            font-weight:bold;
+        }
+
+        .order-btn{
+            display:block;
+            margin:20px auto;
+            background:black;
+            color:white;
+            border:none;
+            padding:12px 40px;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .order-btn:hover{
+            background:#222;
+            transform:scale(1.05);
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <nav>
+        <h1>Mango Hub 🥭</h1>
+    </nav>
+
+    <h1 class="title">
+        Our Menu
+    </h1>
+
+    <div class="products">
+
+        <!-- Fresh Mango Juice -->
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?q=80&w=800&auto=format&fit=crop"
+                 alt="Fresh Mango Juice">
+
+            <h3>Fresh Mango Juice</h3>
+
+            <p>$5</p>
+
+            <a href="/order/">
+                <button class="order-btn">
+                    Order Now
+                </button>
+            </a>
+
+        </div>
+
+        <!-- Mango Ice Cream -->
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=800&auto=format&fit=crop"
+                 alt="Mango Ice Cream">
+
+            <h3>Mango Ice Cream</h3>
+
+            <p>$8</p>
+
+            <a href="/order/">
+                <button class="order-btn">
+                    Order Now
+                </button>
+            </a>
+
+        </div>
+
+        <!-- Mango Smoothie -->
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=800&auto=format&fit=crop"
+                 alt="Mango Smoothie">
+
+            <h3>Mango Smoothie</h3>
+
+            <p>$6</p>
+
+            <a href="/order/">
+                <button class="order-btn">
+                    Order Now
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
